@@ -19,6 +19,13 @@
 //	SetConsoleOutputCP(1251);
 //
 //	int speed;
+// //#define KMH_MC(speed) ((speed) * 5/18)
+//int main()
+//{
+//	SetConsoleCP(1251);
+//	SetConsoleOutputCP(1251);
+//
+//	int speed;
 //	printf("Введите скорость в КМ/Ч: ");
 //	scanf_s("%d", &speed);
 //	printf("Скорость в М/С: %d", KMH_MC(speed));
