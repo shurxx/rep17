@@ -32,6 +32,12 @@ int main()
 	SetConsoleCP(1251);
 	SetConsoleOutputCP(1251);
 	int sum; 
+#define PR(sum) (sum * 9/10)
+	int main()
+	{
+		SetConsoleCP(1251);
+		SetConsoleOutputCP(1251);
+		int sum;
 
 	printf("¬ведите сумму покупки: ");
 	scanf_s("%d", &sum);
@@ -42,3 +48,5 @@ int main()
 		printf("sum");
 	}return 0;
 }
+
+//
