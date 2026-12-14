@@ -19,13 +19,6 @@
 //	SetConsoleOutputCP(1251);
 //
 //	int speed;
-// //#define KMH_MC(speed) ((speed) * 5/18)
-//int main()
-//{
-//	SetConsoleCP(1251);
-//	SetConsoleOutputCP(1251);
-//
-//	int speed;
 //	printf("Введите скорость в КМ/Ч: ");
 //	scanf_s("%d", &speed);
 //	printf("Скорость в М/С: %d", KMH_MC(speed));
@@ -33,16 +26,13 @@
 //}
 
 
-#define PR(sum) (sum * 9/10)
-int main()
-{
-	SetConsoleCP(1251);
-	SetConsoleOutputCP(1251);
-	int sum; 
-
-	printf("Введите сумму покупки: ");
-	scanf_s("%d", &sum);
-	if (sum >= 1000) {
+//#define KMH_MC(speed) ((speed) * 5/18)
+//int main()
+//{
+//	SetConsoleCP(1251);
+//	SetConsoleOutputCP(1251);
+//
+//	int speed;
 		printf("Итог: %d", PR(sum));
 	}
 	else {
