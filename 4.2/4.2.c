@@ -25,7 +25,7 @@
 //	return 0;
 //}
 
-
+//измен2
 #define PR(sum) (sum * 9/10)
 int main()
 {
